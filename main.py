@@ -101,7 +101,7 @@ LAUNCH_SD = 0.85
 # in a viral week the denominator is capped at 10 ranks, so filling all
 # 10 slots is free.
 BANDS = (
-    (0.895, (0,), 0.85),      # no-breakout-like: empty unless near-certain
+    (0.88, (0,), 0.85),      # no-breakout-like: empty unless near-certain
     (0.985, (2, 3, 4), 0.08),  # quiet-like
     (1.10, (4, 5, 6, 7, 8), 0.08),  # normal-like
     (float("inf"), (11, 12, 13, 14, 15, 16, 17, 18), 0.03),  # viral-like
